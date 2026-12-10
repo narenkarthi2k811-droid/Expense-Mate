@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpenseMate | Dashboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">Expense<span>Mate</span><small>STUDENT FINANCE</small></a>
+      <nav class="side-nav">
+        <a class="active" href="index.html">▦ <span>Dashboard</span></a>
+        <a href="transactions.html">↕ <span>Transactions</span></a>
+        <a href="budget.html">◷ <span>Budget planner</span></a>
+        <a href="comparison.html">▥ <span>Monthly comparison</span></a>
+        <a href="savings.html">◎ <span>Savings tracker</span></a>
+        <a href="reminders.html">♧ <span>Reminders</span></a>
+        <a href="profile.html">♙ <span>My profile</span></a>
+      </nav>
+      <div class="sidebar-note"><strong>Small steps matter.</strong><p>Build better money habits, one day at a time.</p></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div><span class="eyebrow">YOUR MONEY, IN ONE PLACE</span><h1>Dashboard</h1></div><a class="avatar-link" href="profile.html" id="topAvatar">G</a></header>
+      <section class="welcome-row">
+        <div><h2 id="welcomeText">Welcome back!</h2><p>Here is your financial overview for this month.</p></div>
+        <div class="date-chip" id="todayLabel"></div>
+      </section>
+      <section class="stats-grid">
+        <article class="stat-card purple"><span>Total balance</span><strong id="balanceValue">₹0</strong><small>Income minus expenses</small></article>
+        <article class="stat-card green"><span>Income this month</span><strong id="incomeValue">₹0</strong><small>Money received</small></article>
+        <article class="stat-card coral"><span>Expenses this month</span><strong id="expenseValue">₹0</strong><small>Money spent</small></article>
+        <article class="stat-card blue"><span>Saved so far</span><strong id="savedValue">₹0</strong><small>Across your savings goals</small></article>
+      </section>
+      <section class="two-column">
+        <article class="panel">
+          <div class="panel-heading"><div><span class="eyebrow">ACTIVITY</span><h3>Recent transactions</h3></div><a href="transactions.html" class="text-link">View all →</a></div>
+          <div id="recentTransactions" class="transaction-list"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><div><span class="eyebrow">MONTHLY LIMIT</span><h3>Budget overview</h3></div><a href="budget.html" class="text-link">Manage →</a></div>
+          <div id="dashboardBudget"></div>
+        </article>
+      </section>
+      <section class="two-column lower-grid">
+        <article class="panel">
+          <div class="panel-heading"><div><span class="eyebrow">SPENDING HABITS</span><h3>Needs vs wants</h3></div><a href="transactions.html" class="text-link">Explore →</a></div>
+          <div id="needWantSummary"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><div><span class="eyebrow">YOUR NEXT MILESTONE</span><h3>Savings goals</h3></div><a href="savings.html" class="text-link">View goals →</a></div>
+          <div id="dashboardSavings"></div>
+        </article>
+      </section>
+      <footer>ExpenseMate · A simple way to manage student expenses</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body></html>

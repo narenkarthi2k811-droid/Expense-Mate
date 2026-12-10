@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ExpenseMate | Transactions</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="transactions"><div class="app-shell">
+<aside class="sidebar"><a class="brand" href="index.html">Expense<span>Mate</span><small>STUDENT FINANCE</small></a><nav class="side-nav">
+<a href="index.html">▦ <span>Dashboard</span></a><a class="active" href="transactions.html">↕ <span>Transactions</span></a><a href="budget.html">◷ <span>Budget planner</span></a><a href="comparison.html">▥ <span>Monthly comparison</span></a><a href="savings.html">◎ <span>Savings tracker</span></a><a href="reminders.html">♧ <span>Reminders</span></a><a href="profile.html">♙ <span>My profile</span></a></nav><div class="sidebar-note"><strong>Track every rupee.</strong><p>Small entries make a big difference.</p></div></aside>
+<main class="main-area"><header class="topbar"><div><span class="eyebrow">MONEY IN / MONEY OUT</span><h1>Transactions</h1></div><a class="avatar-link" href="profile.html" id="topAvatar">G</a></header>
+<div class="page-intro"><div><h2>Your activity</h2><p>Add, search, filter, edit or delete your transactions.</p></div></div>
+<section class="panel form-panel"><div class="panel-heading"><div><span class="eyebrow">NEW ENTRY</span><h3 id="formTitle">Add a transaction</h3></div></div>
+<form id="transactionForm" class="form-grid">
+<input type="hidden" id="editId">
+<div class="field"><label for="txTitle">Description</label><input id="txTitle" required maxlength="45" placeholder="e.g. Lunch at canteen"></div>
+<div class="field"><label for="txAmount">Amount (₹)</label><input id="txAmount" type="number" min="1" step="0.01" required placeholder="e.g. 250"></div>
+<div class="field"><label for="txType">Transaction type</label><select id="txType"><option value="expense">Expense</option><option value="income">Income</option></select></div>
+<div class="field"><label for="txCategory">Category</label><select id="txCategory"><option>Food</option><option>Transport</option><option>Shopping</option><option>Education</option><option>Entertainment</option><option>Health</option><option>Other</option><option>Allowance</option><option>Salary</option></select></div>
+<div class="field"><label for="txNeedWant">Need or want?</label><select id="txNeedWant"><option value="need">Need</option><option value="want">Want</option><option value="na">Not applicable</option></select></div>
+<div class="field"><label for="txDate">Date</label><input id="txDate" type="date" required></div>
+<div class="field full"><label for="txNote">Note (optional)</label><input id="txNote" maxlength="100" placeholder="Add a short note"></div>
+<div class="form-actions full"><button class="btn primary" type="submit" id="saveTxBtn">Add transaction</button><button class="btn secondary hidden" type="button" id="cancelEdit">Cancel edit</button></div>
+</form><p class="form-hint">Your entries are saved in this browser. No bank account is connected.</p></section>
+<section class="panel"><div class="panel-heading"><div><span class="eyebrow">YOUR RECORDS</span><h3>All transactions</h3></div><strong id="txCount" class="count-pill">0 entries</strong></div>
+<div class="filters"><input id="searchTx" placeholder="Search description or category..."><select id="filterType"><option value="all">All types</option><option value="expense">Expenses</option><option value="income">Income</option></select><select id="filterNeedWant"><option value="all">Needs + wants</option><option value="need">Needs</option><option value="want">Wants</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Description</th><th>Category</th><th>Need / want</th><th>Date</th><th>Amount</th><th>Actions</th></tr></thead><tbody id="transactionsTable"></tbody></table></div></section>
+<footer>ExpenseMate · A simple way to manage student expenses</footer></main></div><script src="app.js"></script></body></html>
